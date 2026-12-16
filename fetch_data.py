@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch build & release status for Matrinsoft GNOME repos, output data.json."""
+"""Fetch build & release status for Lingmo repos, output data.json."""
 import json
 import os
 import sys
@@ -8,7 +8,7 @@ import urllib.error
 from datetime import datetime, timezone
 
 API = "https://api.github.com"
-ORG = "Matrinsoft"
+ORG = "LingmoOS"
 TOKEN = os.environ.get("GH_TOKEN", "")
 
 def api(path):

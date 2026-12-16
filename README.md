@@ -1,7 +1,10 @@
 # LingmoOS Build Dashboard
 
-Web dashboard to monitor the build and release status of the 79 GNOME source
-repositories in the [Matrinsoft](https://github.com/Matrinsoft) organization.
+Web dashboard to monitor the build and release status of the 39 `lingmo*`
+component repositories in the [LingmoOS](https://github.com/LingmoOS)
+organization. The list mirrors the repositories checked out in the local
+workspace; remote repositories that are no longer maintained are deliberately
+left out.
 
 ## How it works
 
@@ -34,13 +37,13 @@ python server.py
    `https://lingmoos.github.io/build-dashboard/`.
 
 > `fetch-data.yml` uses the built-in `GITHUB_TOKEN`, which can read public
-> repository actions/releases data across the `Matrinsoft` org.
+> repository actions/releases data across the `LingmoOS` org.
 
 ## Files
 
 | File | Purpose |
 |------|---------|
-| `repos.json` | List of the 79 repository names to monitor |
+| `repos.json` | List of the 39 repository names to monitor |
 | `fetch_data.py` | Fetches build + release status → `data.json` |
 | `data.json` | Generated snapshot (refreshed by Actions) |
 | `index.html` / `app.js` / `style.css` | Frontend |
