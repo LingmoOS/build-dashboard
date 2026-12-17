@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:42:57.912692+00:00",
+  "generated_at": "2026-12-17T07:48:03.785210+00:00",
   "repos": [
     {
       "name": "lingmo-appstore",
@@ -46,7 +46,7 @@
         "branch": "main",
         "url": "https://github.com/LingmoOS/lingmo-builder/actions/runs/49871755637",
         "run_at": "2026-12-16T18:26:14Z",
-        "updated_at": "2026-12-16T19:04:25Z"
+        "updated_at": "2026-12-17T06:05:39Z"
       },
       "release": {
         "tag": "lingmoOS-2612161853.build",
