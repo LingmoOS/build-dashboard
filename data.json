@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:41:35.741249+00:00",
+  "generated_at": "2026-12-21T09:43:53.903954+00:00",
   "repos": [
     {
       "name": "lingmo-appstore",
@@ -113,9 +113,9 @@
         "conclusion": "success",
         "name": "Upload to OBS",
         "branch": "main",
-        "url": "https://github.com/LingmoOS/aurora/actions/runs/49645684581",
-        "run_at": "2026-12-15T20:57:46Z",
-        "updated_at": "2026-12-15T20:59:04Z"
+        "url": "https://github.com/LingmoOS/aurora/actions/runs/50749284042",
+        "run_at": "2026-12-21T07:12:54Z",
+        "updated_at": "2026-12-21T07:15:35Z"
       },
       "release": {
         "tag": null
@@ -128,9 +128,9 @@
         "conclusion": "success",
         "name": "Upload to OBS",
         "branch": "main",
-        "url": "https://github.com/LingmoOS/lingmo-core/actions/runs/49645694082",
-        "run_at": "2026-12-15T20:57:49Z",
-        "updated_at": "2026-12-15T20:58:50Z"
+        "url": "https://github.com/LingmoOS/lingmo-core/actions/runs/50741188113",
+        "run_at": "2026-12-21T06:13:22Z",
+        "updated_at": "2026-12-21T06:15:24Z"
       },
       "release": {
         "tag": null
@@ -479,9 +479,9 @@
         "conclusion": "success",
         "name": "Upload to OBS",
         "branch": "main",
-        "url": "https://github.com/LingmoOS/lingmo-systemicons/actions/runs/49645902496",
-        "run_at": "2026-12-15T20:58:55Z",
-        "updated_at": "2026-12-15T21:00:22Z"
+        "url": "https://github.com/LingmoOS/lingmo-systemicons/actions/runs/50750207442",
+        "run_at": "2026-12-21T07:19:26Z",
+        "updated_at": "2026-12-21T07:21:49Z"
       },
       "release": {
         "tag": "2.0.5",
