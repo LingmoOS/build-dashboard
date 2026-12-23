@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:34:42.654578+00:00",
+  "generated_at": "2026-12-23T20:54:32.806665+00:00",
   "repos": [
     {
       "name": "lingmo-appstore",
@@ -113,9 +113,9 @@
         "conclusion": "success",
         "name": "Upload to OBS",
         "branch": "main",
-        "url": "https://github.com/LingmoOS/aurora/actions/runs/51066249361",
-        "run_at": "2026-12-22T13:12:29Z",
-        "updated_at": "2026-12-22T13:14:25Z"
+        "url": "https://github.com/LingmoOS/aurora/actions/runs/51422436732",
+        "run_at": "2026-12-23T19:45:21Z",
+        "updated_at": "2026-12-23T19:47:19Z"
       },
       "release": {
         "tag": null
@@ -128,9 +128,9 @@
         "conclusion": "success",
         "name": "Upload to OBS",
         "branch": "main",
-        "url": "https://github.com/LingmoOS/lingmo-core/actions/runs/50741188113",
-        "run_at": "2026-12-21T06:13:22Z",
-        "updated_at": "2026-12-21T06:15:24Z"
+        "url": "https://github.com/LingmoOS/lingmo-core/actions/runs/51422417728",
+        "run_at": "2026-12-23T19:45:15Z",
+        "updated_at": "2026-12-23T19:48:26Z"
       },
       "release": {
         "tag": null
@@ -176,9 +176,9 @@
         "conclusion": "success",
         "name": "Upload to OBS",
         "branch": "main",
-        "url": "https://github.com/LingmoOS/lingmo-dm/actions/runs/49645722358",
-        "run_at": "2026-12-15T20:57:58Z",
-        "updated_at": "2026-12-15T20:59:08Z"
+        "url": "https://github.com/LingmoOS/lingmo-dm/actions/runs/51422391793",
+        "run_at": "2026-12-23T19:45:09Z",
+        "updated_at": "2026-12-23T19:47:01Z"
       },
       "release": {
         "tag": null
@@ -464,9 +464,9 @@
         "conclusion": "success",
         "name": "Upload to OBS",
         "branch": "main",
-        "url": "https://github.com/LingmoOS/lingmo_settings/actions/runs/51248565825",
-        "run_at": "2026-12-23T04:37:06Z",
-        "updated_at": "2026-12-23T04:39:19Z"
+        "url": "https://github.com/LingmoOS/lingmo_settings/actions/runs/51433908166",
+        "run_at": "2026-12-23T20:44:10Z",
+        "updated_at": "2026-12-23T20:46:11Z"
       },
       "release": {
         "tag": null
