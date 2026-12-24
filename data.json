@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:54:32.806665+00:00",
+  "generated_at": "2026-12-24T01:12:58.883803+00:00",
   "repos": [
     {
       "name": "lingmo-appstore",
@@ -44,15 +44,15 @@
         "conclusion": "success",
         "name": "Build ISO of Lingmo OS",
         "branch": "main",
-        "url": "https://github.com/LingmoOS/lingmo-builder/actions/runs/49871755637",
-        "run_at": "2026-12-16T18:26:14Z",
-        "updated_at": "2026-12-22T10:29:34Z"
+        "url": "https://github.com/LingmoOS/lingmo-builder/actions/runs/51437071458",
+        "run_at": "2026-12-23T21:00:58Z",
+        "updated_at": "2026-12-23T21:37:20Z"
       },
       "release": {
-        "tag": "lingmoOS-2612161853.build",
-        "name": "Build lingmoOS-2612161853.build",
-        "url": "https://github.com/LingmoOS/lingmo-builder/releases/tag/lingmoOS-2612161853.build",
-        "published_at": "2026-12-16T18:53:37Z"
+        "tag": "lingmoOS-2612232126.build",
+        "name": "Build lingmoOS-2612232126.build",
+        "url": "https://github.com/LingmoOS/lingmo-builder/releases/tag/lingmoOS-2612232126.build",
+        "published_at": "2026-12-23T21:26:51Z"
       }
     },
     {
@@ -128,9 +128,9 @@
         "conclusion": "success",
         "name": "Upload to OBS",
         "branch": "main",
-        "url": "https://github.com/LingmoOS/lingmo-core/actions/runs/51422417728",
-        "run_at": "2026-12-23T19:45:15Z",
-        "updated_at": "2026-12-23T19:48:26Z"
+        "url": "https://github.com/LingmoOS/lingmo-core/actions/runs/51442525760",
+        "run_at": "2026-12-23T21:29:50Z",
+        "updated_at": "2026-12-23T21:31:41Z"
       },
       "release": {
         "tag": null
