@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:02:59.554172+00:00",
+  "generated_at": "2026-12-24T20:39:27.216209+00:00",
   "repos": [
     {
       "name": "lingmo-appstore",
@@ -113,9 +113,9 @@
         "conclusion": "success",
         "name": "Upload to OBS",
         "branch": "main",
-        "url": "https://github.com/LingmoOS/aurora/actions/runs/51422436732",
-        "run_at": "2026-12-23T19:45:21Z",
-        "updated_at": "2026-12-23T19:47:19Z"
+        "url": "https://github.com/LingmoOS/aurora/actions/runs/51648641782",
+        "run_at": "2026-12-24T18:59:46Z",
+        "updated_at": "2026-12-24T19:01:59Z"
       },
       "release": {
         "tag": null
