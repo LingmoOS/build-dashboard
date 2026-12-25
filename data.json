@@ -1,10 +1,16 @@
 {
-  "generated_at": "2026-12-25T15:04:07.878778+00:00",
+  "generated_at": "2026-12-25T20:33:40.302767+00:00",
   "repos": [
     {
       "name": "lingmo-appstore",
       "build": {
-        "status": "none"
+        "status": "completed",
+        "conclusion": "failure",
+        "name": "Upload to OBS",
+        "branch": "main",
+        "url": "https://github.com/LingmoOS/lingmo-appstore/actions/runs/51843244685",
+        "run_at": "2026-12-25T20:25:26Z",
+        "updated_at": "2026-12-25T20:26:44Z"
       },
       "release": {
         "tag": null
@@ -113,9 +119,9 @@
         "conclusion": "success",
         "name": "Upload to OBS",
         "branch": "main",
-        "url": "https://github.com/LingmoOS/aurora/actions/runs/51648641782",
-        "run_at": "2026-12-24T18:59:46Z",
-        "updated_at": "2026-12-24T19:01:59Z"
+        "url": "https://github.com/LingmoOS/aurora/actions/runs/51843754364",
+        "run_at": "2026-12-25T20:30:00Z",
+        "updated_at": "2026-12-25T20:32:38Z"
       },
       "release": {
         "tag": null
