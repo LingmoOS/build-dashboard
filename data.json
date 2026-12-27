@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:32:27.302656+00:00",
+  "generated_at": "2026-12-27T20:04:28.960315+00:00",
   "repos": [
     {
       "name": "lingmo-appstore",
@@ -197,9 +197,9 @@
         "conclusion": "success",
         "name": "Upload to OBS",
         "branch": "main",
-        "url": "https://github.com/LingmoOS/lingmo-filemanager/actions/runs/52105141832",
-        "run_at": "2026-12-27T11:59:20Z",
-        "updated_at": "2026-12-27T12:01:35Z"
+        "url": "https://github.com/LingmoOS/lingmo-filemanager/actions/runs/52157620101",
+        "run_at": "2026-12-27T19:10:26Z",
+        "updated_at": "2026-12-27T19:12:51Z"
       },
       "release": {
         "tag": null
@@ -227,9 +227,9 @@
         "conclusion": "success",
         "name": "Upload to OBS",
         "branch": "main",
-        "url": "https://github.com/LingmoOS/lingmo-framework/actions/runs/49645749911",
-        "run_at": "2026-12-15T20:58:07Z",
-        "updated_at": "2026-12-15T20:59:12Z"
+        "url": "https://github.com/LingmoOS/lingmo-framework/actions/runs/52157608693",
+        "run_at": "2026-12-27T19:10:21Z",
+        "updated_at": "2026-12-27T19:12:52Z"
       },
       "release": {
         "tag": null
@@ -470,9 +470,9 @@
         "conclusion": "success",
         "name": "Upload to OBS",
         "branch": "main",
-        "url": "https://github.com/LingmoOS/lingmo_settings/actions/runs/51433908166",
-        "run_at": "2026-12-23T20:44:10Z",
-        "updated_at": "2026-12-23T20:46:11Z"
+        "url": "https://github.com/LingmoOS/lingmo_settings/actions/runs/52163034721",
+        "run_at": "2026-12-27T19:55:44Z",
+        "updated_at": "2026-12-27T19:57:47Z"
       },
       "release": {
         "tag": null
